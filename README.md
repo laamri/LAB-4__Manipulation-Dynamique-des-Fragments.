@@ -7,7 +7,11 @@ Elle illustre l'utilisation des **fragments dynamiques**, la navigation avec `Fr
 
 ## 🎬 Vidéo explicative
 
-> 📹 *Vidéo à venir — lien à ajouter ici*
+
+
+https://github.com/user-attachments/assets/774b7b9a-cb9c-4a0f-a38a-fd4d130874af
+
+
 
 <!-- Une fois ta vidéo uploadée (YouTube, Google Drive, etc.), remplace la ligne ci-dessous -->
 <!-- [![Voir la vidéo](https://img.shields.io/badge/▶_Voir_la_vidéo-YouTube-red?style=for-the-badge&logo=youtube)](LIEN_ICI) -->
