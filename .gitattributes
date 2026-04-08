@@ -1,0 +1,18 @@
+# Normalize text files in the repository
+* text=auto
+
+# Keep source/config files in LF
+*.java text eol=lf
+*.kt text eol=lf
+*.kts text eol=lf
+*.gradle text eol=lf
+*.xml text eol=lf
+*.properties text eol=lf
+*.pro text eol=lf
+*.md text eol=lf
+
+# Platform scripts
+gradlew text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
